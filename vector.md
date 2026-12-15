@@ -42,11 +42,17 @@ The names used on the [main map](https://map.atownsend.org.uk/vector/#4.33/53.95
 
 Yes, you're welcome to link to it.  As you zoom in the URL changes, so the contents of the URL bar should always link to what you are seeing.
 
-## Can I use these vector tiles?
+## Can I use these vector tiles personally?
 
 By all means do create map styles (based on the example style here, or on something else altogether) based on this schema.  You can add this as a layer to another map, provided that you link back to the map style somehow (e.g. by linking to this page) and credit OpenStreetMap on the map layer as described on OSM's [copyright](https://www.openstreetmap.org/copyright) page.
 
 What you are not allowed to do is any sort of bulk downloading (such as directly downloading the vector tile file itself, or downloading more than you need to display on screen at once).  What any normal person would view as normal usage of a web map is likely to be absolutely fine.  Please use the scripts to generate your own vector tiles if you'd like to host some yourself.
+
+## Can I use these vector tiles in an app?
+
+It depends. All apps must pass a valid and uniquely identifiable user agent, not just a generic non-browser one like "Go-http-client". If you're just a local history society in somewhere like [Mavis Enderby](https://en.wikipedia.org/wiki/Mavis_Enderby) then total usage is unlikely to trouble the scorers, and I'm sure you'll be fine.  However, if you're an app with national coverage, this might be a problem - please message [me](https://www.openstreetmap.org/message/new/SomeoneElse) via OpenStreetMap before using.  Regardless of anything else, please don't hardcode the address of this vector tile server into any app in case I need to change it or you need to use a different source of vector tiles.
+
+Problematic usage will be blocked, and if anyone [obfuscates](https://en.osm.town/@osm_tech/115968544599864782) their origin to try and evade this it will [result](https://en.wikipedia.org/wiki/Tragedy_of_the_commons) in this server no longer being public for everyone else.
 
 ## Is this map accurate?
 

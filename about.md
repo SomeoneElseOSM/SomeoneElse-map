@@ -52,7 +52,7 @@ Similar "normal usage is likely to be fine" rules apply to the vector map tiles 
 
 It depends. All apps must pass a valid and uniquely identifiable user agent, not just a generic non-browser one like "Go-http-client". If you're just a local history society in somewhere like [Mavis Enderby](https://en.wikipedia.org/wiki/Mavis_Enderby) then total usage is unlikely to trouble the scorers, and I'm sure you'll be fine.  However, if you're an app with national coverage, this might be a problem - please message [me](https://www.openstreetmap.org/message/new/SomeoneElse) via OpenStreetMap before using.  Regardless of anything else, please don't hardcode the address of this tile server into any app in case I need to change it or you need to use a different tile server.
 
-Problematic usage will be blocked, and if anyone [obfuscates](https://en.osm.town/@osm_tech/115968544599864782) their origin to try and evade this it will [result](https://en.wikipedia.org/wiki/Tragedy_of_the_commons) in the the server no longer being public for everyone else.
+Problematic usage will be blocked, and if anyone [obfuscates](https://en.osm.town/@osm_tech/115968544599864782) their origin to try and evade this it will [result](https://en.wikipedia.org/wiki/Tragedy_of_the_commons) in this server no longer being public for everyone else.
 
 ## Is this map accurate?
 

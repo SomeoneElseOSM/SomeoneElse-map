@@ -40,13 +40,19 @@ It uses geographical customisation so that (for example) a [Welsh name](https://
 
 Yes, you're welcome to link to it.  As you zoom in the URL changes, so the contents of the URL bar should always link to what you are seeing.
 
-## Can I use these map tiles?
+## Can I use these map tiles personally?
 
 The raster map is actually composed of a series of map tiles, such as [this one](https://map.atownsend.org.uk/hot/13/4070/2627.png).  You can add these tiles as a layer to another map, provided that you link back to the map style somehow (e.g. by linking to this page) and credit OpenStreetMap on the map layer as described on OSM's [copyright](https://www.openstreetmap.org/copyright) page.
 
 What you are not allowed to do is any sort of bulk downloading (i.e. downloading more than you need to display on screen at once).  What any normal person would view as normal usage of a web map is likely to be absolutely fine.
 
 Similar "normal usage is likely to be fine" rules apply to the vector map tiles too.  However, the way that these are served is slightly different; if that becomes problematic I'll have to review how and if it can continue to be provided.
+
+## Can I use these map tiles in an app?
+
+It depends. All apps must pass a valid and uniquely identifiable user agent, not just a generic non-browser one like "Go-http-client". If you're just a local history society in somewhere like [Mavis Enderby](https://en.wikipedia.org/wiki/Mavis_Enderby) then total usage is unlikely to trouble the scorers, and I'm sure you'll be fine.  However, if you're an app with national coverage, this might be a problem - please message [me](https://www.openstreetmap.org/message/new/SomeoneElse) via OpenStreetMap before using.  Regardless of anything else, please don't hardcode the address of this tile server into any app in case I need to change it or you need to use a different tile server.
+
+Problematic usage will be blocked, and if anyone [obfuscates](https://en.osm.town/@osm_tech/115968544599864782) their origin to try and evade this it will [result](https://en.wikipedia.org/wiki/Tragedy_of_the_commons) in the the server no longer being public for everyone else.
 
 ## Is this map accurate?
 
